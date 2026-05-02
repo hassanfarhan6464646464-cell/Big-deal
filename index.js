@@ -4,7 +4,7 @@ const fs = require("fs");
 // 🔐 ===============================
 // 👉 YAHAN APNA DISCORD BOT TOKEN DALO
 // 🔐 ===============================
-const TOKEN = "MTQ5OTc5Mzk3OTkxNzYwMjg0Nw.GBycsZ.loldQXWBECw4KaS1gOFGvR-xhwhJr5U1Nd-A3g";
+const TOKEN = "MTQ5OTc5Mzk3OTkxNzYwMjg0Nw.GIv1DE.EZbB868UwK8nFOjIHVfmoAHylYFJLVdpet2QDc";
 
 // 👇 APNE ROLE IDs DAAL (IMPORTANT)
 const OWNER_ROLE = "1458116518167445549";
