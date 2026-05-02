@@ -1,10 +1,10 @@
-const { Client, GatewayIntentBits, ChannelType, PermissionsBitField } = require("discord.js");
+uconst { Client, GatewayIntentBits, ChannelType, PermissionsBitField } = require("discord.js");
 const fs = require("fs");
 
 // 🔐 ===============================
 // 👉 YAHAN APNA DISCORD BOT TOKEN DALO
 // 🔐 ===============================
-const TOKEN = "MTQ5OTc5Mzk3OTkxNzYwMjg0Nw.GIv1DE.EZbB868UwK8nFOjIHVfmoAHylYFJLVdpet2QDc";
+const TOKEN = "PASTE_YOUR_BOT_TOKEN_HERE";
 
 // 👇 APNE ROLE IDs DAAL (IMPORTANT)
 const OWNER_ROLE = "1458116518167445549";
